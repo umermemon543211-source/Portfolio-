@@ -1,7 +1,7 @@
 "use client";
 import { Fragment, useRef } from "react";
 import { gsap, MOTION, useGSAP } from "@/lib";
-import { about, education, skills } from "@/data/content";
+import { about, skills, timeline } from "@/data/content";
 
 export default function About() {
   const root = useRef<HTMLElement>(null);
@@ -45,10 +45,18 @@ export default function About() {
           <Fragment key={i}><span className="word glyph">{w}</span> </Fragment>
         ))}
       </p>
-      <div className="education">
-        <h3>{education.degree}</h3>
-        <p>{education.school}, {education.years}</p>
-      </div>
+      <h2 className="sr-only">Experience, education and certification</h2>
+      <dl className="timeline">
+        {timeline.map((t) => (
+          <div key={t.label}>
+            <dt>{t.label}</dt>
+            <dd>
+              <h3>{t.title}</h3>
+              <p>{t.detail}</p>
+            </dd>
+          </div>
+        ))}
+      </dl>
       <h2 className="sr-only">Skills</h2>
       <div className="strips">
         {skills.map((row, i) => (

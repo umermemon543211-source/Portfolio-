@@ -97,15 +97,28 @@ export const projects: Project[] = [
 ];
 
 export const about =
-  "I'm a computer science student who learns by building. I like clean, responsive apps, efficient code and working in a team, and I'm looking for my first hands-on role.";
+  "I'm a computer science student who learns by building, and a full stack developer intern at IISOL. I like clean, responsive apps, efficient code and working in a team.";
 
-export const education = {
-  degree: "Bachelor of Science in Computer Science",
-  school: "Mohammad Ali Jinnah University (MAJU)",
-  years: "2024 to 2028",
-};
+/** Shown under the About statement, in this order. */
+export const timeline = [
+  {
+    label: "Experience",
+    title: "Full Stack Developer, paid internship",
+    detail: "IISOL, 2026 to present",
+  },
+  {
+    label: "Education",
+    title: "Bachelor of Science in Computer Science",
+    detail: "Mohammad Ali Jinnah University (MAJU), 2024 to 2028",
+  },
+  {
+    label: "Certification",
+    title: "Linux Essentials",
+    detail: "Cisco Networking Academy, December 2026",
+  },
+];
 
 export const skills = [
-  ["React", "Node.js", "Express.js", "MongoDB", "JavaScript", "Tailwind CSS"],
-  ["HTML", "CSS", "Redux Toolkit", "Socket.io", "JWT", "Stripe", "Cloudinary"],
+  ["HTML", "CSS", "JavaScript", "React", "Express.js", "MongoDB", "Node.js"],
+  ["Version control (Git)", "Claude Code", "Tailwind CSS", "Redux Toolkit", "Socket.io", "JWT", "Stripe"],
 ];
